@@ -15,3 +15,6 @@ he gets there he can check for fruits in sight again.
 
 When there are no fruits left the thread ends and the average score is shown on the screen and you can compare
 this algorithms score with the rest.
+
+If the algorithm fails it will go to a random point to try and fix itself, this can be caused by the angle 
+of its movement.
